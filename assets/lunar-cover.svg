@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="370" viewBox="0 0 1080 370" role="img" aria-labelledby="title desc">
+<title id="title">Yashwanth H M</title><desc id="desc">An editorial lunar cover for a developer building browser agents and multilingual search.</desc>
+<defs>
+  <linearGradient id="space" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0c1018"/><stop offset="1" stop-color="#101823"/></linearGradient>
+  <radialGradient id="moon" cx=".26" cy=".28" r=".76"><stop stop-color="#cac1b1"/><stop offset=".35" stop-color="#8a897f"/><stop offset=".72" stop-color="#343d48"/><stop offset="1" stop-color="#1c2632"/></radialGradient>
+  <radialGradient id="crater" cx=".3" cy=".32" r=".68"><stop stop-color="#333e48"/><stop offset=".78" stop-color="#535861"/><stop offset="1" stop-color="#b3a999"/></radialGradient>
+  <linearGradient id="fade" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#0c1018"/><stop offset=".66" stop-color="#0c1018" stop-opacity=".95"/><stop offset="1" stop-color="#0c1018" stop-opacity="0"/></linearGradient>
+  <clipPath id="panel"><rect x="1" y="1" width="1078" height="368" rx="21"/></clipPath>
+  <clipPath id="disc"><circle cx="886" cy="202" r="146"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <path fill="url(#space)" d="M0 0h1080v370H0z"/>
+  <g fill="none" stroke="#667583" stroke-opacity=".2">
+    <path d="M0 70h1080M0 300h1080M720 0v370M1030 0v370"/>
+    <ellipse cx="878" cy="196" rx="213" ry="110" transform="rotate(-32 878 196)"/>
+    <ellipse cx="878" cy="196" rx="192" ry="167" stroke-dasharray="2 9"/>
+  </g>
+  <g fill="#c6d2de" opacity=".66"><circle cx="682" cy="111" r="1.5"/><circle cx="748" cy="263" r="1"/><circle cx="1046" cy="108" r="1.6"/><circle cx="1021" cy="48" r="1.2"/><circle cx="1001" cy="312" r="1.5"/><circle cx="799" cy="38" r="1"/><circle cx="715" cy="61" r="1"/><circle cx="1064" cy="252" r="1"/></g>
+  <g clip-path="url(#disc)">
+    <circle cx="886" cy="202" r="146" fill="url(#moon)"/>
+    <g fill="#51606a" opacity=".34">
+      <path d="M743 127c44-14 72 4 84 30s-5 48 7 72 44 35 21 63-67 18-86-3-54-112-26-162z"/>
+      <path d="M864 110c36-25 65-11 69 21s-36 35-23 54 74 15 75 57-81 28-99 8-9-48-32-66-20-56 10-74z"/>
+      <path d="M933 47c14 21 33 51 68 60l48-20z"/>
+    </g>
+    <g fill="url(#crater)" stroke="#adad9f" stroke-opacity=".37">
+      <ellipse cx="824" cy="124" rx="25" ry="20" transform="rotate(-22 824 124)"/><ellipse cx="859" cy="191" rx="17" ry="15"/><ellipse cx="923" cy="125" rx="10" ry="8"/><ellipse cx="949" cy="203" rx="34" ry="28" transform="rotate(25 949 203)"/><ellipse cx="881" cy="284" rx="24" ry="18"/><ellipse cx="889" cy="142" rx="7" ry="6"/><ellipse cx="813" cy="251" rx="12" ry="8"/><ellipse cx="800" cy="210" rx="10" ry="9"/><ellipse cx="1004" cy="157" rx="13" ry="10"/>
+    </g>
+    <g fill="#d1c9ba" opacity=".33"><circle cx="848" cy="151" r="2.2"/><circle cx="858" cy="233" r="2"/><circle cx="827" cy="234" r="1.7"/><circle cx="864" cy="257" r="2"/><circle cx="789" cy="163" r="1.9"/><circle cx="917" cy="249" r="2.6"/><circle cx="968" cy="258" r="1.8"/><circle cx="903" cy="105" r="2.1"/><circle cx="929" cy="173" r="2"/><circle cx="795" cy="275" r="1.8"/></g>
+  </g>
+  <path d="M743 176a146 146 0 0 1 166-118" fill="none" stroke="#d2c8b7" stroke-opacity=".7" stroke-width="1.4"/>
+  <path d="M705 257c74 35 210 4 327-91" fill="none" stroke="#bd9b70" stroke-opacity=".58"/>
+  <circle cx="999" cy="190" r="4" fill="#dfb87e"/>
+  <rect width="771" height="370" fill="url(#fade)"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <circle cx="65" cy="64" r="4.5" fill="#dfb87e"/>
+    <text x="79" y="71" fill="#dfb87e" font-size="21" font-weight="650" letter-spacing="4">DEVELOPER PORTFOLIO</text>
+    <text x="59" y="186" fill="#f6f5ee" font-size="88" font-weight="750" letter-spacing="-3">Yashwanth H M</text>
+    <text x="64" y="243" fill="#c0c9d1" font-size="34">Browser agents &amp; multilingual search</text>
+    <path d="M64 297h566" stroke="#394451"/>
+    <text x="64" y="329" fill="#adb8c5" font-size="20" letter-spacing="1.5">OPEN TO INTERNSHIPS &amp; COLLABORATIONS</text>
+  </g>
+</g>
+<rect x="1.5" y="1.5" width="1077" height="367" rx="20.5" fill="none" stroke="#535e69"/>
+</svg>

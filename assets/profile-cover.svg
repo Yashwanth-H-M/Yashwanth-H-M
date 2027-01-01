@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yashwanth H M — AI agents and real products</title>
+  <desc id="desc">Dark editorial banner with orbital lines and four linked stages: understand, plan, act, verify.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10171d"/><stop offset="1" stop-color="#19272a"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop stop-color="#7be0c0" stop-opacity=".17"/><stop offset="1" stop-color="#7be0c0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sphere" cx=".25" cy=".2" r=".92"><stop stop-color="#c4e5da"/><stop offset=".32" stop-color="#729b90"/><stop offset=".68" stop-color="#34534f"/><stop offset="1" stop-color="#14292b"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d5eadf" stroke-opacity=".045"/></pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="1198" height="358" rx="24"/></clipPath>
+    <clipPath id="planet"><circle cx="970" cy="179" r="116"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <circle cx="972" cy="178" r="265" fill="url(#glow)"/>
+    <g fill="none" stroke="#a9d4c6" stroke-opacity=".22">
+      <ellipse cx="970" cy="178" rx="182" ry="82" transform="rotate(-31 970 178)"/>
+      <ellipse cx="970" cy="178" rx="167" ry="146" stroke-dasharray="2 8"/>
+      <ellipse cx="970" cy="178" rx="141" ry="166" transform="rotate(41 970 178)" stroke-opacity=".13"/>
+      <path d="M759 179H1181M970 14V344" stroke-dasharray="3 7"/>
+    </g>
+    <circle cx="970" cy="178" r="116" fill="url(#sphere)"/>
+    <g clip-path="url(#planet)" fill="none" stroke="#e1f6ef">
+      <path d="M873 118c34 17 52 7 80-13s55-22 95 6M858 159c28 26 54 35 91 23s61-27 121 7M859 215c28-12 73-1 107 25s65 22 97 0" opacity=".22" stroke-width="2"/>
+      <path d="M888 91c-11 48-16 117 36 174M935 66c-9 28-17 66-11 110s19 75 46 118M985 63c54 62 62 140 37 217" opacity=".16"/>
+      <circle cx="928" cy="136" r="27" fill="#142d2d" opacity=".16"/><circle cx="1035" cy="195" r="39" fill="#142d2d" opacity=".18"/>
+    </g>
+    <path d="M811 248c76 25 211-33 317-142" stroke="#9ce4cb" stroke-width="2.5" fill="none"/>
+    <path d="M866 106a116 116 0 0 1 134-39" stroke="#dcf9ee" stroke-width="1.5" opacity=".64" fill="none"/>
+    <g fill="#9ce4cb"><circle cx="824" cy="252" r="4"/><circle cx="1126" cy="108" r="5"/><circle cx="970" cy="32" r="2.5"/><circle cx="970" cy="324" r="2.5"/></g>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <g fill="#9ce4cb" font-size="13" font-weight="700" letter-spacing="2.2"><text x="810" y="277">ACT</text><text x="1052" y="92">VERIFY</text></g>
+      <path d="M62 55h28" stroke="#9ce4cb" stroke-width="3" stroke-linecap="round"/>
+      <text x="103" y="60" fill="#9ce4cb" font-size="16" font-weight="700" letter-spacing="3">AI &amp; FULL-STACK ENGINEERING</text>
+      <text x="57" y="151" fill="#f2f6f3" font-size="76" font-weight="750" letter-spacing="-3">Yashwanth H M</text>
+      <text x="62" y="214" fill="#e1eae5" font-size="42" font-weight="550" letter-spacing="-1">AI agents. Real products.</text>
+      <text x="64" y="252" fill="#a9bfb6" font-size="23">From idea to usable software.</text>
+      <path d="M64 289H684" stroke="#4f6a64" stroke-opacity=".75"/>
+      <circle cx="69" cy="319" r="5" fill="#9ce4cb"/>
+      <text x="83" y="325" fill="#c6d9d1" font-size="17" font-weight="600">OPEN TO INTERNSHIPS &amp; COLLABORATION</text>
+    </g>
+    <path d="M735 18V342" stroke="#809f94" stroke-opacity=".12"/>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="22.5" fill="none" stroke="#4d6862" stroke-opacity=".85"/>
+</svg>

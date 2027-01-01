@@ -1,35 +1,72 @@
-[![Yashwanth H M — Browser agents and multilingual search](assets/lunar-cover.svg)](https://yashwanth-hm.vercel.app/)
+[![Yashwanth H M — AI agents. Real products.](assets/profile-cover.svg)](https://yashwanth-hm.vercel.app/)
 
-# Yashwanth H M
+# Hi, I'm Yashwanth.
 
-I build browser agents and multilingual search tools. I like turning AI ideas into products people can actually use. I’m open to internships and collaborations.
+I'm an AI & Data Science undergraduate building AI-native software, browser automation, and full-stack products. I enjoy taking an idea from a rough sketch to something people can actually use.
 
-**[Explore my portfolio](https://yashwanth-hm.vercel.app/)** · [Résumé (PDF)](https://yashwanth-hm.vercel.app/Yashwanth-HM-Resume.pdf)
+**Open to software engineering and AI internships · Ready to relocate worldwide**
+
+[Portfolio ↗](https://yashwanth-hm.vercel.app/) · [Résumé ↗](https://yashwanth-hm.vercel.app/Yashwanth-HM-Resume.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/yashwanth-h-m-02531a370/)
+
+---
+
+## Featured project
+
+### Mars — An open-source AI browser agent
+
+Mars runs inside Chrome and Edge, using the AI model you choose to research across tabs, interact with pages, and verify what happened. It supports read-only Chat, supervised Agent, and Turbo modes.
+
+**v0.12.29** · **1,174 tests passed** · **Apache-2.0**
+
+[![Watch We asked Mars about Mars — a real browser task](https://raw.githubusercontent.com/Yashwanth-H-M/Mars-browser-agent/ed823c8f15814cf9720367c16777200cdb894dc4/docs/images/we-asked-mars.webp)](https://mars-website-phi.vercel.app/we-asked-mars.mp4)
+
+*16-second edit of an earlier Auto mode run. Not a performance benchmark. The v0.12.29 CI run skipped four live-provider tests.*
+
+[Explore Mars ↗](https://mars-website-phi.vercel.app/) · [Source code ↗](https://github.com/Yashwanth-H-M/Mars-browser-agent) · [Latest release ↗](https://github.com/Yashwanth-H-M/Mars-browser-agent/releases/latest) · [Release verification ↗](https://github.com/Yashwanth-H-M/Mars-browser-agent/blob/main/README_IMPROVEMENTS.md)
 
 ---
 
 ## Selected work
 
-### 01 / Contextline · Multilingual voice search
+### Contextline — Multilingual voice RAG
 
-**54.33% → 68.00% Recall@10.** I tested multilingual E5-small on 300 evaluation queries across Hindi, Kannada, and Telugu. The gain measures retrieval, not end-to-end voice latency.
+Voice-enabled retrieval across Hindi, Kannada, and Telugu. Combines multilingual embeddings, keyword search, and reciprocal rank fusion.
 
-[View source](https://github.com/Yashwanth-H-M/Contextline-Multilingual-Voice-RAG) · [Read the benchmark](https://github.com/Yashwanth-H-M/Contextline-Multilingual-Voice-RAG/blob/main/OFFICIAL_BENCHMARK_COMPLIANCE.md)
+**54.33% → 68.00% Recall@10** across 300 multilingual evaluation queries. This measures retrieval quality, not end-to-end voice latency.
 
-### 02 / Mars · Browser agent for cross-tab research
+[Repository ↗](https://github.com/Yashwanth-H-M/Contextline-Multilingual-Voice-RAG) · [Benchmark ↗](https://github.com/Yashwanth-H-M/Contextline-Multilingual-Voice-RAG/blob/main/OFFICIAL_BENCHMARK_COMPLIANCE.md)
 
-A working browser extension that carries out tasks across tabs. Watch it gather and compare information in a real browser session.
+### Canopy CRM — Greenhouse operations platform
 
-[![Watch a real Mars browser session](https://raw.githubusercontent.com/Yashwanth-H-M/Yashwanth-Lunar-Portfolio/c26abf9e421a27c47ae2705d46075ffafa93184b/public/mars-comparison.webp)](https://yashwanth-hm.vercel.app/mars-comparison.mp4)
+A team-built application for plant inventory, operations, and customer workflows. I led a four-person team and worked on the dashboard and frontend request deduplication.
 
-[Watch the 20-second demo](https://yashwanth-hm.vercel.app/mars-comparison.mp4) · [View source](https://github.com/Yashwanth-H-M/Mars-Fully-Agentic-Browser)
+[Repository ↗](https://github.com/Yashwanth-H-M/Canopy-CRM)
 
-### 03 / More projects
+### Sevapali — Citizen appointment and queue management
 
-- **[Canopy CRM](https://github.com/Yashwanth-H-M/Canopy-CRM):** I worked on the dashboard and reduced duplicate frontend requests in a four-person team building greenhouse operations software.
-- **[Sevapali](https://github.com/Yashwanth-H-M/sevapali):** A citizen-facing token booking app with a staff queue-management interface.
-- **[Lunar Portfolio](https://yashwanth-hm.vercel.app/):** An interactive lunar site with product previews and demos.
+A citizen-facing booking interface with a staff queue-management workflow, designed to make public-service appointments easier.
+
+[Repository ↗](https://github.com/Yashwanth-H-M/sevapali)
+
+### Lunar Portfolio — A space-inspired developer portfolio
+
+An interactive portfolio bringing my projects, demos, and engineering story together.
+
+[Explore the portfolio ↗](https://yashwanth-hm.vercel.app/)
 
 ---
 
-[Portfolio](https://yashwanth-hm.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yashwanth-h-m/)
+## What I work with
+
+**AI & agents:** LLM integration, tool calling, browser automation, RAG, retrieval evaluation
+
+**Languages:** TypeScript, JavaScript, Python, C++, SQL
+
+**Product engineering:** React, Next.js, Node.js, FastAPI, PostgreSQL, Tailwind CSS, GitHub Actions
+
+## How I build
+
+I use AI to move faster, while keeping human judgment and accountability at the center. I care about useful products, thoughtful interfaces, testable engineering, and making the result easy for someone else to use.
+
+[Portfolio](https://yashwanth-hm.vercel.app/) · [GitHub projects](https://github.com/Yashwanth-H-M?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/yashwanth-h-m-02531a370/)
+

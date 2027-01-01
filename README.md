@@ -18,7 +18,13 @@ Mars runs inside Chrome and Edge, using the AI model you choose to research acro
 
 **v0.12.29** · **1,174 tests passed** · **Apache-2.0**
 
-[![Watch We asked Mars about Mars — a real browser task](https://raw.githubusercontent.com/Yashwanth-H-M/Mars-browser-agent/ed823c8f15814cf9720367c16777200cdb894dc4/docs/images/we-asked-mars.webp)](https://mars-website-phi.vercel.app/we-asked-mars.mp4)
+<p align="center">
+  <a href="https://mars-website-phi.vercel.app/we-asked-mars.mp4">
+    <img src="https://raw.githubusercontent.com/Yashwanth-H-M/Mars-browser-agent/ed823c8f15814cf9720367c16777200cdb894dc4/docs/images/we-asked-mars.webp" width="460" alt="Watch We asked Mars about Mars — a real browser task" />
+  </a>
+  <br />
+  <a href="https://mars-website-phi.vercel.app/we-asked-mars.mp4"><strong>▶ Watch the real browser demo</strong></a>
+</p>
 
 *16-second edit of an earlier Auto mode run. Not a performance benchmark. The v0.12.29 CI run skipped four live-provider tests.*
 
